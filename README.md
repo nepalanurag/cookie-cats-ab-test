@@ -52,8 +52,8 @@ python3 src/analyze.py
 The script verifies the dataset (columns, unique userids, both arms),
 prints a run log, and writes `outputs/results.json` plus four figures to
 `figures/` (retention by arm, engagement distribution, bootstrap
-distribution of the day-7 difference, retention decay curve). The output
-of the verified run is saved in `RUN_LOG.txt`. CI (`.github/workflows/`)
+distribution of the day-7 difference, retention decay curve). The verified run's output
+is saved in `outputs/results.json`. CI (`.github/workflows/`)
 re-runs the script on every push and fails if the regenerated
 `outputs/results.json` differs from the committed one — which is why
 `requirements.txt` is fully pinned: the last digits of a few p-values
